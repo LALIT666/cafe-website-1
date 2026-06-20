@@ -1,0 +1,154 @@
+/* ===== GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #e9e2d0;
+  overflow-x: hidden;
+}
+
+.font-script {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+}
+
+/* ===== LOADER ===== */
+#loader {
+  transition:
+    opacity 0.7s ease,
+    visibility 0.7s ease;
+}
+#loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* ===== NAVBAR ===== */
+#navbar {
+  background: transparent;
+  transition: all 0.4s ease;
+}
+#navbar.scrolled {
+  background: rgba(58, 46, 38, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  padding: 0;
+}
+
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #d97706;
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* ===== PRODUCT CARDS ===== */
+.product-card {
+  transform: translateY(0);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ===== HEART BUTTON ===== */
+.heart-btn.liked i {
+  font-weight: 900;
+  color: white;
+}
+.heart-btn.liked {
+  background: #ef4444 !important;
+}
+
+/* ===== COUNTER ANIMATION ===== */
+.counter {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+.counter.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== CUSTOM ANIMATIONS ===== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: 200px 0;
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #e9e2d0;
+}
+::-webkit-scrollbar-thumb {
+  background: #b45309;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #92400e;
+}
+
+/* ===== PAGE TRANSITION ===== */
+.page-enter {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-parallax {
+    background-attachment: scroll !important;
+  }
+}

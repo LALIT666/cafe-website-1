@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earlys - Richest Coffee in the City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="text-gray-800 bg-[#e9e2d0]">
+    <!-- ===== LOADER ===== -->
+    <div
+      id="loader"
+      class="fixed inset-0 bg-[#3a2e26] z-50 flex items-center justify-center transition-opacity duration-700"
+    >
+      <div class="text-center">
+        <i
+          class="fa-solid fa-mug-hot text-6xl text-amber-400 animate-bounce"
+        ></i>
+        <p class="text-white mt-4 text-lg tracking-widest animate-pulse">
+          EARLYS COFFEE
+        </p>
+      </div>
+    </div>
+
+    <!-- ===== HERO SECTION WITH NAVBAR INSIDE ===== -->
+    <section class="max-w-6xl mx-auto mt-6 px-4">
+      <div
+        class="relative rounded-2xl overflow-hidden h-[500px]"
+        style="
+          background-image: url(&quot;https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1400&quot;);
+          background-size: cover;
+          background-position: center;
+        "
+      >
+        <!-- Dark overlay -->
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <!-- Navbar inside hero -->
+        <nav
+          class="relative flex items-center justify-between px-6 md:px-10 py-6 text-white z-10"
+        >
+          <a
+            href="index.html"
+            class="text-xl font-bold tracking-widest hover:text-amber-300 transition"
+            >EARLYS</a
+          >
+
+          <ul class="hidden md:flex gap-8 text-sm tracking-wider">
+            <li>
+              <a
+                href="index.html"
+                class="nav-link active hover:text-amber-300 transition"
+                >HOME</a
+              >
+            </li>
+            <li>
+              <a
+                href="coffee.html"
+                class="nav-link hover:text-amber-300 transition"
+                >COFFEE</a
+              >
+            </li>
+            <li>
+              <a
+                href="bakery.html"
+                class="nav-link hover:text-amber-300 transition"
+                >BAKERY</a
+              >
+            </li>
+            <li>
+              <a
+                href="shop.html"
+                class="nav-link hover:text-amber-300 transition"
+                >SHOP</a
+              >
+            </li>
+            <li>
+              <a
+                href="about.html"
+                class="nav-link hover:text-amber-300 transition"
+                >ABOUT</a
+              >
+            </li>
+            <li>
+              <a
+                href="login.html"
+                class="nav-link hover:text-amber-300 transition"
+                >LOGIN</a
+              >
+            </li>
+          </ul>
+
+          <button id="menuBtn" class="md:hidden text-2xl">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <a href="#" class="hidden md:block">
+            <i
+              class="fa-solid fa-magnifying-glass text-lg hover:text-amber-300 transition"
+            ></i>
+          </a>
+        </nav>
+
+        <!-- Hero Text -->
+        <div class="relative px-8 md:px-16 mt-20 text-white max-w-lg z-10">
+          <p class="text-lg mb-2" data-aos="fade-up">Welcome!</p>
+          <h2
+            class="text-4xl md:text-5xl font-bold leading-tight mb-6"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            We serve the richest coffee in the city!
+          </h2>
+          <a href="shop.html">
+            <button
+              class="bg-amber-600 text-white px-8 py-3 rounded-full text-sm hover:bg-amber-700 hover:scale-105 transition-all duration-300 shadow-lg"
+              data-aos="fade-up"
+              data-aos-delay="400"
+            >
+              <i class="fa-solid fa-cart-shopping mr-2"></i> Order Now
+            </button>
+          </a>
+        </div>
+
+        <!-- Mobile menu -->
+        <div
+          id="mobileMenu"
+          class="md:hidden hidden absolute top-20 left-4 right-4 bg-[#3a2e26]/95 backdrop-blur-md rounded-xl px-6 py-4 z-20"
+        >
+          <a
+            href="index.html"
+            class="block py-2 text-white hover:text-amber-300"
+            >HOME</a
+          >
+          <a
+            href="coffee.html"
+            class="block py-2 text-white hover:text-amber-300"
+            >COFFEE</a
+          >
+          <a
+            href="bakery.html"
+            class="block py-2 text-white hover:text-amber-300"
+            >BAKERY</a
+          >
+          <a href="shop.html" class="block py-2 text-white hover:text-amber-300"
+            >SHOP</a
+          >
+          <a
+            href="about.html"
+            class="block py-2 text-white hover:text-amber-300"
+            >ABOUT</a
+          >
+          <a
+            href="login.html"
+            class="block py-2 text-white hover:text-amber-300"
+            >LOGIN</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORY ICONS ===== -->
+    <section class="max-w-4xl mx-auto py-14 px-4">
+      <div class="flex justify-around flex-wrap gap-8 text-center">
+        <div
+          class="category-card flex flex-col items-center gap-3 cursor-pointer group"
+          data-aos="zoom-in"
+          data-aos-delay="0"
+        >
+          <div
+            class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 group-hover:shadow-xl transition-all duration-300"
+          >
+            <i
+              class="fa-solid fa-mug-hot text-3xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs tracking-wider font-medium">Hot Coffee</p>
+        </div>
+
+        <div
+          class="category-card flex flex-col items-center gap-3 cursor-pointer group"
+          data-aos="zoom-in"
+          data-aos-delay="100"
+        >
+          <div
+            class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 group-hover:shadow-xl transition-all duration-300"
+          >
+            <i
+              class="fa-solid fa-glass-water text-3xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs tracking-wider font-medium">Cold Coffee</p>
+        </div>
+
+        <div
+          class="category-card flex flex-col items-center gap-3 cursor-pointer group"
+          data-aos="zoom-in"
+          data-aos-delay="200"
+        >
+          <div
+            class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 group-hover:shadow-xl transition-all duration-300"
+          >
+            <i
+              class="fa-solid fa-mug-saucer text-3xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs tracking-wider font-medium">Cup Coffee</p>
+        </div>
+
+        <div
+          class="category-card flex flex-col items-center gap-3 cursor-pointer group"
+          data-aos="zoom-in"
+          data-aos-delay="300"
+        >
+          <div
+            class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 group-hover:shadow-xl transition-all duration-300"
+          >
+            <i
+              class="fa-solid fa-cake-candles text-3xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs tracking-wider font-medium">Dessert</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SPECIAL COFFEE ===== -->
+    <section class="bg-[#f3ece0] py-16">
+      <h2
+        class="text-center text-2xl font-semibold tracking-widest mb-12"
+        data-aos="fade-up"
+      >
+        OUR SPECIAL COFFEE
+      </h2>
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6"
+      >
+        <!-- Card 1 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="0"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <div class="absolute top-3 right-3">
+              <button
+                class="heart-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+              >
+                <i class="fa-regular fa-heart text-sm"></i>
+              </button>
+            </div>
+            <div
+              class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"
+            ></div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Lungo Coffee</h3>
+            <p class="text-xs text-gray-500 mb-4 leading-relaxed">
+              An espresso coffee drink, topped with a small amount of hot water.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 199</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 hover:scale-105 transition-all duration-300"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <div class="absolute top-3 right-3">
+              <button
+                class="heart-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+              >
+                <i class="fa-regular fa-heart text-sm"></i>
+              </button>
+            </div>
+            <div
+              class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"
+            ></div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Dalgona Coffee</h3>
+            <p class="text-xs text-gray-500 mb-4 leading-relaxed">
+              Whipped coffee made using instant coffee with creamy top.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 159</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 hover:scale-105 transition-all duration-300"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <div class="absolute top-3 right-3">
+              <button
+                class="heart-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+              >
+                <i class="fa-regular fa-heart text-sm"></i>
+              </button>
+            </div>
+            <div
+              class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"
+            ></div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Iced Coffee</h3>
+            <p class="text-xs text-gray-500 mb-4 leading-relaxed">
+              Iced coffee is a coffee beverage served cold and refreshing.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 149</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 hover:scale-105 transition-all duration-300"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <div class="absolute top-3 right-3">
+              <button
+                class="heart-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+              >
+                <i class="fa-regular fa-heart text-sm"></i>
+              </button>
+            </div>
+            <div
+              class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"
+            ></div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Filter Coffee</h3>
+            <p class="text-xs text-gray-500 mb-4 leading-relaxed">
+              This coffee and its chicory freshly roasted daily.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 59</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 hover:scale-105 transition-all duration-300"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SPECIAL DESSERT ===== -->
+      <h2
+        class="text-center text-2xl font-semibold tracking-widest mt-20 mb-12"
+        data-aos="fade-up"
+      >
+        OUR SPECIAL DESSERT
+      </h2>
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6"
+      >
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="0"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1610632380989-680fe40816c6?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <div class="absolute top-3 right-3">
+              <button
+                class="heart-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+              >
+                <i class="fa-regular fa-heart text-sm"></i>
+              </button>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Black Coffee</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Made with milk solids, coffee beans, water.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 199</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 hover:scale-105 transition-all"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1559620192-032c4bc4674e?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <div class="absolute top-3 right-3">
+              <button
+                class="heart-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+              >
+                <i class="fa-regular fa-heart text-sm"></i>
+              </button>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Chocolate Tiramisu</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Made with layers of mascarpone cream and cocoa.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 250</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 hover:scale-105 transition-all"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <div class="absolute top-3 right-3">
+              <button
+                class="heart-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+              >
+                <i class="fa-regular fa-heart text-sm"></i>
+              </button>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Churros</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Hot chocolate made with bittersweet chocolate dip.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 170</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 hover:scale-105 transition-all"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <div class="absolute top-3 right-3">
+              <button
+                class="heart-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+              >
+                <i class="fa-regular fa-heart text-sm"></i>
+              </button>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Australian Lamingtons</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Made with a delicious sponge cake and coconut.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 280</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 hover:scale-105 transition-all"
+              >
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COFFEE BEANS BANNER ===== -->
+    <section class="bg-[#e9e2d0] py-20 overflow-hidden">
+      <div
+        class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-around gap-10 px-6"
+      >
+        <img
+          src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?w=400"
+          class="w-52 rounded-2xl shadow-lg hover:rotate-3 transition-transform duration-500"
+          data-aos="fade-right"
+        />
+        <div class="text-center" data-aos="zoom-in">
+          <h2 class="text-3xl md:text-4xl font-semibold mb-6">
+            Check out our best<br />coffee beans
+          </h2>
+          <a href="shop.html">
+            <button
+              class="bg-gray-900 text-white px-8 py-3 rounded-full text-sm hover:bg-amber-700 hover:scale-105 transition-all duration-300 shadow-lg"
+            >
+              <i class="fa-solid fa-arrow-right mr-2"></i> Explore our products
+            </button>
+          </a>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400"
+          class="w-52 rounded-2xl shadow-lg hover:-rotate-3 transition-transform duration-500"
+          data-aos="fade-left"
+        />
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="bg-[#f3ece0] py-20 px-6">
+      <p
+        class="text-center font-script text-xl text-amber-800"
+        data-aos="fade-up"
+      >
+        Come and join
+      </p>
+      <h2
+        class="text-center text-2xl font-semibold tracking-widest mb-12"
+        data-aos="fade-up"
+        data-aos-delay="100"
+      >
+        OUR HAPPY CUSTOMERS
+      </h2>
+
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div
+          class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-2"
+          data-aos="fade-up"
+          data-aos-delay="0"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <img
+              src="https://i.pravatar.cc/60?img=47"
+              class="w-12 h-12 rounded-full border-2 border-amber-400"
+            />
+            <div>
+              <h4 class="font-semibold">Jane Adams</h4>
+              <div class="text-amber-400 text-sm">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            <i class="fa-solid fa-quote-left text-amber-300 mr-1"></i>
+            I stopped by to have a cappuccino and honestly it was the best I've
+            ever had. Great place with perfectly normal prices that I recommend
+            to everyone.
+            <i class="fa-solid fa-quote-right text-amber-300 ml-1"></i>
+          </p>
+        </div>
+
+        <div
+          class="bg-white p-6 rounded-xl shadow-lg scale-105 border-2 border-amber-400 hover:-translate-y-2 transition-all duration-300"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div
+            class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-400 text-white text-xs px-3 py-1 rounded-full"
+          >
+            Featured
+          </div>
+          <div class="flex items-center gap-3 mb-4">
+            <img
+              src="https://i.pravatar.cc/60?img=12"
+              class="w-12 h-12 rounded-full border-2 border-amber-400"
+            />
+            <div>
+              <h4 class="font-semibold">Sam Williams</h4>
+              <div class="text-amber-400 text-sm">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            <i class="fa-solid fa-quote-left text-amber-300 mr-1"></i>
+            I've been ordering beans from you for ten years, the quality is
+            consistently high! Grateful for the excellent customer service and
+            roasts.
+            <i class="fa-solid fa-quote-right text-amber-300 ml-1"></i>
+          </p>
+        </div>
+
+        <div
+          class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-2"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <img
+              src="https://i.pravatar.cc/60?img=45"
+              class="w-12 h-12 rounded-full border-2 border-amber-400"
+            />
+            <div>
+              <h4 class="font-semibold">Angela Gonzales</h4>
+              <div class="text-amber-400 text-sm">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            <i class="fa-solid fa-quote-left text-amber-300 mr-1"></i>
+            Their excellent customer service and quality beans give way to the
+            best cups of coffee I've ever tasted at home.
+            <i class="fa-solid fa-quote-right text-amber-300 ml-1"></i>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section
+      class="relative py-20 px-6"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1400&quot;);
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+      "
+    >
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div
+        class="relative max-w-xl mx-auto text-center text-white"
+        data-aos="zoom-in"
+      >
+        <i class="fa-solid fa-envelope text-4xl text-amber-400 mb-4"></i>
+        <h2 class="text-3xl font-semibold mb-4">Join in and get 15% Off!</h2>
+        <p class="text-sm mb-8 opacity-80">
+          Subscribe to our newsletter and get 15% off discount code
+        </p>
+        <form class="flex bg-white rounded-full overflow-hidden shadow-xl">
+          <input
+            type="email"
+            placeholder="Enter your email address"
+            class="flex-1 px-6 py-3 text-gray-700 text-sm outline-none"
+          />
+          <button
+            class="bg-amber-600 text-white px-8 text-sm hover:bg-amber-700 transition font-medium"
+          >
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-[#3a2e26] text-gray-300 py-14 px-6">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-6 gap-8 text-sm"
+      >
+        <div class="col-span-2 md:col-span-1">
+          <h1 class="text-white text-2xl font-bold mb-3">EARLYS</h1>
+          <p class="text-xs text-gray-400 leading-relaxed">
+            Serving the richest coffee since 2020.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-semibold mb-4">PRIVACY</h4>
+          <ul class="space-y-2 text-xs">
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              Terms of use
+            </li>
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              Privacy policy
+            </li>
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              Cookies
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">SERVICES</h4>
+          <ul class="space-y-2 text-xs">
+            <li class="hover:text-amber-400 cursor-pointer transition">Shop</li>
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              Order ahead
+            </li>
+            <li class="hover:text-amber-400 cursor-pointer transition">Menu</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">ABOUT US</h4>
+          <ul class="space-y-2 text-xs">
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              Find a location
+            </li>
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              About us
+            </li>
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              Our story
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">INFORMATION</h4>
+          <ul class="space-y-2 text-xs">
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              Plans & pricing
+            </li>
+            <li class="hover:text-amber-400 cursor-pointer transition">
+              Sell your products
+            </li>
+            <li class="hover:text-amber-400 cursor-pointer transition">Jobs</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Social Icons -->
+      <div
+        class="max-w-6xl mx-auto mt-10 pt-8 border-t border-gray-600 flex flex-col md:flex-row justify-between items-center gap-4"
+      >
+        <p class="text-xs text-gray-500">
+          © 2025 Earlys Coffee. All rights reserved.
+        </p>
+        <div class="flex gap-4">
+          <a
+            href="#"
+            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-amber-600 transition-all duration-300"
+          >
+            <i class="fa-brands fa-twitter text-white"></i>
+          </a>
+          <a
+            href="#"
+            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-amber-600 transition-all duration-300"
+          >
+            <i class="fa-brands fa-facebook-f text-white"></i>
+          </a>
+          <a
+            href="#"
+            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-amber-600 transition-all duration-300"
+          >
+            <i class="fa-brands fa-instagram text-white"></i>
+          </a>
+          <a
+            href="#"
+            class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-amber-600 transition-all duration-300"
+          >
+            <i class="fa-brands fa-linkedin-in text-white"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button
+      id="backToTop"
+      class="fixed bottom-6 right-6 w-12 h-12 bg-amber-600 text-white rounded-full shadow-lg hidden items-center justify-center hover:bg-amber-700 hover:scale-110 transition-all duration-300 z-50"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

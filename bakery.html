@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earlys - Bakery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="text-gray-800 bg-[#e9e2d0]">
+    <!-- ===== NAVBAR ===== -->
+    <nav
+      id="navbar"
+      class="fixed top-0 w-full z-40 bg-[#3a2e26]/95 backdrop-blur-md"
+    >
+      <div
+        class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <a
+          href="index.html"
+          class="text-xl font-bold tracking-widest text-white"
+          >EARLYS</a
+        >
+        <ul class="hidden md:flex gap-8 text-sm tracking-wider text-white">
+          <li>
+            <a
+              href="index.html"
+              class="nav-link hover:text-amber-300 transition"
+              >HOME</a
+            >
+          </li>
+          <li>
+            <a
+              href="coffee.html"
+              class="nav-link hover:text-amber-300 transition"
+              >COFFEE</a
+            >
+          </li>
+          <li>
+            <a
+              href="bakery.html"
+              class="nav-link active hover:text-amber-300 transition"
+              >BAKERY</a
+            >
+          </li>
+          <li>
+            <a href="shop.html" class="nav-link hover:text-amber-300 transition"
+              >SHOP</a
+            >
+          </li>
+          <li>
+            <a
+              href="about.html"
+              class="nav-link hover:text-amber-300 transition"
+              >ABOUT</a
+            >
+          </li>
+          <li>
+            <a
+              href="login.html"
+              class="nav-link hover:text-amber-300 transition"
+              >LOGIN</a
+            >
+          </li>
+        </ul>
+        <button id="menuBtn" class="md:hidden text-white text-2xl">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div id="mobileMenu" class="md:hidden hidden bg-[#3a2e26]/95 px-6 py-4">
+        <a href="index.html" class="block py-2 text-white">HOME</a>
+        <a href="coffee.html" class="block py-2 text-white">COFFEE</a>
+        <a href="bakery.html" class="block py-2 text-amber-400">BAKERY</a>
+        <a href="shop.html" class="block py-2 text-white">SHOP</a>
+        <a href="about.html" class="block py-2 text-white">ABOUT</a>
+        <a href="login.html" class="block py-2 text-white">LOGIN</a>
+      </div>
+    </nav>
+
+    <!-- ===== HERO BANNER ===== -->
+    <section class="pt-16">
+      <div
+        class="relative h-[350px] overflow-hidden"
+        style="
+          background-image: url(&quot;https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400&quot;);
+          background-size: cover;
+          background-position: center;
+        "
+      >
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div
+          class="relative max-w-6xl mx-auto px-6 h-full flex flex-col justify-center text-white"
+        >
+          <p class="font-script text-amber-300 text-lg mb-2" data-aos="fade-up">
+            Fresh from the oven
+          </p>
+          <h1
+            class="text-4xl md:text-5xl font-bold mb-3"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            Our Bakery
+          </h1>
+          <p
+            class="text-sm md:text-base opacity-80 max-w-md"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            Handcrafted breads, pastries & desserts baked fresh every morning.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section class="max-w-5xl mx-auto py-12 px-4">
+      <div class="flex flex-wrap justify-center gap-6 text-center">
+        <div
+          class="category-card flex flex-col items-center gap-2 cursor-pointer group"
+          data-aos="zoom-in"
+        >
+          <div
+            class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 transition"
+          >
+            <i
+              class="fa-solid fa-bread-slice text-2xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs font-medium">Breads</p>
+        </div>
+        <div
+          class="category-card flex flex-col items-center gap-2 cursor-pointer group"
+          data-aos="zoom-in"
+          data-aos-delay="100"
+        >
+          <div
+            class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 transition"
+          >
+            <i
+              class="fa-solid fa-cookie-bite text-2xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs font-medium">Cookies</p>
+        </div>
+        <div
+          class="category-card flex flex-col items-center gap-2 cursor-pointer group"
+          data-aos="zoom-in"
+          data-aos-delay="200"
+        >
+          <div
+            class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 transition"
+          >
+            <i
+              class="fa-solid fa-cake-candles text-2xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs font-medium">Cakes</p>
+        </div>
+        <div
+          class="category-card flex flex-col items-center gap-2 cursor-pointer group"
+          data-aos="zoom-in"
+          data-aos-delay="300"
+        >
+          <div
+            class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 transition"
+          >
+            <i
+              class="fa-solid fa-pizza-slice text-2xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs font-medium">Pastries</p>
+        </div>
+        <div
+          class="category-card flex flex-col items-center gap-2 cursor-pointer group"
+          data-aos="zoom-in"
+          data-aos-delay="400"
+        >
+          <div
+            class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-amber-600 transition"
+          >
+            <i
+              class="fa-solid fa-ice-cream text-2xl text-amber-800 group-hover:text-white transition"
+            ></i>
+          </div>
+          <p class="text-xs font-medium">Desserts</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED PRODUCT (Big Banner) ===== -->
+    <section class="bg-[#f3ece0] py-16 px-6">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+        <div data-aos="fade-right">
+          <img
+            src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600"
+            class="rounded-2xl shadow-xl hover:scale-105 transition-transform duration-500"
+          />
+        </div>
+        <div data-aos="fade-left">
+          <span class="bg-amber-600 text-white text-xs px-3 py-1 rounded-full"
+            >Today's Special</span
+          >
+          <h2 class="text-4xl font-bold mt-4 mb-4">Fresh Croissants</h2>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Baked fresh every morning with butter from local farms. Crispy on
+            the outside, soft and flaky on the inside — the perfect French treat
+            with your morning coffee.
+          </p>
+          <div class="flex items-center gap-4 mb-6">
+            <span class="text-3xl font-bold text-amber-700">€ 120</span>
+            <span class="text-gray-400 line-through">€ 180</span>
+            <span class="bg-red-100 text-red-600 text-xs px-2 py-1 rounded"
+              >33% OFF</span
+            >
+          </div>
+          <button
+            class="bg-gray-900 text-white px-8 py-3 rounded-full hover:bg-amber-700 hover:scale-105 transition-all duration-300 shadow-lg"
+          >
+            <i class="fa-solid fa-cart-plus mr-2"></i> Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BAKERY PRODUCTS GRID ===== -->
+    <section class="max-w-6xl mx-auto py-16 px-6">
+      <h2
+        class="text-center text-2xl font-semibold tracking-widest mb-12"
+        data-aos="fade-up"
+      >
+        FRESH BAKED GOODS
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Card 1 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1568471173242-461f0a730452?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <span
+              class="absolute top-3 left-3 bg-green-500 text-white text-xs px-3 py-1 rounded-full"
+              >New</span
+            >
+            <button
+              class="heart-btn absolute top-3 right-3 w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+            >
+              <i class="fa-regular fa-heart text-sm"></i>
+            </button>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Sourdough Bread</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Traditional sourdough with crispy crust and soft inside.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 150</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 transition-all"
+              >
+                Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <button
+              class="heart-btn absolute top-3 right-3 w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+            >
+              <i class="fa-regular fa-heart text-sm"></i>
+            </button>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Chocolate Cookies</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Soft chocolate chip cookies, baked to perfection.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 80</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 transition-all"
+              >
+                Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <span
+              class="absolute top-3 left-3 bg-red-500 text-white text-xs px-3 py-1 rounded-full"
+              >Hot</span
+            >
+            <button
+              class="heart-btn absolute top-3 right-3 w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+            >
+              <i class="fa-regular fa-heart text-sm"></i>
+            </button>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Red Velvet Cake</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Moist red velvet with cream cheese frosting.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 450</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 transition-all"
+              >
+                Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <button
+              class="heart-btn absolute top-3 right-3 w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+            >
+              <i class="fa-regular fa-heart text-sm"></i>
+            </button>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Blueberry Muffin</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Fluffy muffins loaded with fresh blueberries.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 95</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 transition-all"
+              >
+                Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <button
+              class="heart-btn absolute top-3 right-3 w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+            >
+              <i class="fa-regular fa-heart text-sm"></i>
+            </button>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Cinnamon Roll</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Sweet cinnamon roll topped with vanilla glaze.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 110</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 transition-all"
+              >
+                Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1587244141612-998c1bb1edd1?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <span
+              class="absolute top-3 left-3 bg-amber-500 text-white text-xs px-3 py-1 rounded-full"
+              >Special</span
+            >
+            <button
+              class="heart-btn absolute top-3 right-3 w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+            >
+              <i class="fa-regular fa-heart text-sm"></i>
+            </button>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Donut Box</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Assorted glazed donuts — 6 pieces variety pack.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 350</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 transition-all"
+              >
+                Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1464195244916-405fa0a82545?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <button
+              class="heart-btn absolute top-3 right-3 w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+            >
+              <i class="fa-regular fa-heart text-sm"></i>
+            </button>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Cheesecake</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Classic New York cheesecake with berry topping.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 280</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 transition-all"
+              >
+                Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div
+          class="product-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 group"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400"
+              class="h-52 w-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
+            <span
+              class="absolute top-3 left-3 bg-green-500 text-white text-xs px-3 py-1 rounded-full"
+              >New</span
+            >
+            <button
+              class="heart-btn absolute top-3 right-3 w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-red-500 hover:text-white transition"
+            >
+              <i class="fa-regular fa-heart text-sm"></i>
+            </button>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Apple Pie</h3>
+            <p class="text-xs text-gray-500 mb-4">
+              Homemade apple pie with cinnamon and crust.
+            </p>
+            <div class="flex justify-between items-center">
+              <span class="font-bold text-amber-800 text-lg">€ 320</span>
+              <button
+                class="bg-gray-900 text-white text-xs px-4 py-2 rounded-full hover:bg-amber-600 transition-all"
+              >
+                Order
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ORDER CUSTOM CAKE BANNER ===== -->
+    <section
+      class="relative py-20 px-6 my-10"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=1400&quot;);
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+      "
+    >
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div
+        class="relative max-w-3xl mx-auto text-center text-white"
+        data-aos="zoom-in"
+      >
+        <i class="fa-solid fa-cake-candles text-5xl text-amber-400 mb-4"></i>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Order Custom Cakes</h2>
+        <p class="text-sm md:text-base opacity-90 mb-8 max-w-xl mx-auto">
+          Birthdays, weddings, anniversaries — we craft custom cakes for your
+          special moments. Place your order 24 hours in advance.
+        </p>
+        <button
+          class="bg-amber-600 text-white px-8 py-3 rounded-full hover:bg-amber-700 hover:scale-105 transition-all duration-300 shadow-lg"
+        >
+          <i class="fa-solid fa-phone mr-2"></i> Contact Us
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== FRESHNESS PROMISE ===== -->
+    <section class="bg-[#f3ece0] py-16 px-6">
+      <h2 class="text-center text-2xl font-semibold mb-12" data-aos="fade-up">
+        Our Promise
+      </h2>
+      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div
+          class="bg-white p-8 rounded-xl text-center shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+          data-aos="fade-up"
+        >
+          <div
+            class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fa-solid fa-wheat-awn text-2xl text-amber-700"></i>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">100% Organic</h3>
+          <p class="text-sm text-gray-500">
+            We use only organic flour and farm-fresh ingredients.
+          </p>
+        </div>
+
+        <div
+          class="bg-white p-8 rounded-xl text-center shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div
+            class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fa-solid fa-clock text-2xl text-amber-700"></i>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">Baked Daily</h3>
+          <p class="text-sm text-gray-500">
+            Every item is freshly baked each morning at 5 AM.
+          </p>
+        </div>
+
+        <div
+          class="bg-white p-8 rounded-xl text-center shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div
+            class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fa-solid fa-award text-2xl text-amber-700"></i>
+          </div>
+          <h3 class="font-semibold text-lg mb-2">Award Winning</h3>
+          <p class="text-sm text-gray-500">
+            Voted "Best Bakery in the City" for 3 years running.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-[#3a2e26] text-gray-300 py-12 px-6">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-sm"
+      >
+        <div class="col-span-2 md:col-span-1">
+          <h1 class="text-white text-2xl font-bold mb-3">EARLYS</h1>
+          <p class="text-xs text-gray-400">
+            Fresh bakery & richest coffee since 2020.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">QUICK LINKS</h4>
+          <ul class="space-y-2 text-xs">
+            <li>
+              <a href="index.html" class="hover:text-amber-400 transition"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a href="coffee.html" class="hover:text-amber-400 transition"
+                >Coffee</a
+              >
+            </li>
+            <li>
+              <a href="shop.html" class="hover:text-amber-400 transition"
+                >Shop</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">CONTACT</h4>
+          <ul class="space-y-2 text-xs">
+            <li><i class="fa-solid fa-phone mr-2"></i> +91 98765 43210</li>
+            <li><i class="fa-solid fa-envelope mr-2"></i> hello@earlys.com</li>
+            <li><i class="fa-solid fa-location-dot mr-2"></i> Mumbai, India</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">FOLLOW US</h4>
+          <div class="flex gap-3">
+            <a
+              href="#"
+              class="w-9 h-9 bg-gray-700 rounded-full flex items-center justify-center hover:bg-amber-600 transition"
+              ><i class="fa-brands fa-twitter text-white text-sm"></i
+            ></a>
+            <a
+              href="#"
+              class="w-9 h-9 bg-gray-700 rounded-full flex items-center justify-center hover:bg-amber-600 transition"
+              ><i class="fa-brands fa-facebook-f text-white text-sm"></i
+            ></a>
+            <a
+              href="#"
+              class="w-9 h-9 bg-gray-700 rounded-full flex items-center justify-center hover:bg-amber-600 transition"
+              ><i class="fa-brands fa-instagram text-white text-sm"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div
+        class="max-w-6xl mx-auto mt-8 pt-6 border-t border-gray-600 text-center"
+      >
+        <p class="text-xs text-gray-500">
+          © 2025 Earlys Coffee & Bakery. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button
+      id="backToTop"
+      class="fixed bottom-6 right-6 w-12 h-12 bg-amber-600 text-white rounded-full shadow-lg hidden items-center justify-center hover:bg-amber-700 hover:scale-110 transition-all duration-300 z-50"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
